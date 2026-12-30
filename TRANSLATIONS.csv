@@ -1,0 +1,76 @@
+﻿Original (zh),English UI
+接收区设置,Receive Settings
+保存数据到文件,Save data to file
+自动换行显示,Auto line wrap
+显示接收时间,Show timestamp
+暂停显示,Pause display
+保存数据,Save data
+16进制显示,Hex display
+清空显示,Clear
+网络设置,Network Settings
+1.协议类型,1. Protocol
+2.本地IP地址,2. Local IP
+2.本地ip地址,2. Local IP
+2.远程ip地址,2. Remote IP
+3.本地端口号,3. Local port
+3.远程端口号,3. Remote port
+开始监听,Listen
+开始连接,Connect
+断开,Close
+发送设置,Send Settings
+发送完自动清空,Clear after send
+自动发送附加位,Auto append bytes
+周期发送,Periodic send
+发送文件,Send file
+16进制发送,Hex send
+载入文件,Load file
+网络数据接收,Received data
+数据发送,Send data
+客户端:,Clients:
+远程主机:,Remote host:
+远程IP,Remote IP
+端口号,Port
+发送,Send
+状态：Ready,Status: Ready
+状态：打开,Status: Open
+状态：关闭,Status: Closed
+发送计数：%s,TX: %s
+接收计数：%s,RX: %s
+发送计数：0,TX: 0
+接收计数：0,RX: 0
+清除发送和接收计数,Reset TX/RX counters
+清除,Reset
+请输入合法的时间间隔/ms,Enter a valid interval in ms
+已连接到服务器IP: %s 端口: %s,"Connected to server IP: %s, port: %s"
+连接已断开,Connection closed
+客户端：%s 成功连接！,Client %s connected
+客户端：%s 断开连接！,Client %s disconnected
+十六进制输入的长度必须是2的倍数,Hex input length must be a multiple of 2
+十六进制数中包含非法字符！,Hex input contains invalid characters!
+解码错误，请尝试16进制显示,Decode error - try hex display
+端口已被占用,Port is already in use
+请填写正确的远程主机IP和端口号,Enter a valid remote host IP and port
+请先设置TCP网络,Configure the TCP socket first
+请先设置UDP网络,Configure the UDP socket first
+发送不可为空,Nothing to send
+当前无任何连接,No active connection
+当前没有任何连接,No active connection
+当前没有需要的数据,No data to save
+%s文件保存成功! ,Saved to %s
+文件载入成功,File loaded
+文件载入失败,Failed to load file
+保存文件,Save file
+Text文件(*.txt),Text files (*.txt)
+所有文件(*.*),All files (*.*)
+是否要退出程序？,Exit NetAssist?
+错误,Error
+警告,Warning
+成功,Success
+本程序,NetAssist
+确定,OK
+取消,Cancel
+附加位设置,Appended bytes
+固定位 (16进制),Fixed bytes (hex)
+方法一,Method 1
+方法二,Method 2
+并未选择任何方法,no method selected
